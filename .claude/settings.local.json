@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir /s /b \"C:\\\\gitClone\\\\infoApiborne\")",
+      "Bash(powershell -Command \"Get-ChildItem -Path ''C:\\\\gitClone\\\\infoApiborne'' -Force -Recurse | Select-Object FullName\")",
+      "WebSearch",
+      "WebFetch(domain:www.3cx.com)"
+    ]
+  }
+}
